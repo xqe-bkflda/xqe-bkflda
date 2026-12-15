@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="300" viewBox="0 0 1180 300" fill="none">
+<defs>
+  <linearGradient id="rainbow" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#ff2d95"/>
+    <stop offset="17%" stop-color="#ff5f1f"/>
+    <stop offset="34%" stop-color="#ffe234"/>
+    <stop offset="51%" stop-color="#37ff8b"/>
+    <stop offset="68%" stop-color="#22d3ff"/>
+    <stop offset="85%" stop-color="#8b5cff"/>
+    <stop offset="100%" stop-color="#ff2d95"/>
+    <animate attributeName="x1" values="0;1;0" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x2" values="1;2;1" dur="4s" repeatCount="indefinite"/>
+  </linearGradient>
+  <filter id="neon" x="-40%" y="-60%" width="180%" height="220%">
+    <feGaussianBlur stdDeviation="13" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <style>
+    @keyframes glow {{ 0%,100%{{opacity:.75}} 50%{{opacity:1}} }}
+    .halo {{ animation: glow 2.6s ease-in-out infinite; }}
+  </style>
+</defs>
+
+<!-- soft dark backing so it reads on both light and dark GitHub themes -->
+<rect width="1180" height="300" rx="24" fill="#0b0713"/>
+<ellipse class="halo" cx="590" cy="150" rx="520" ry="150" fill="#ff2d95" opacity="0.16"/>
+
+<g filter="url(#neon)" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif"
+   font-size="184" font-weight="900" fill="url(#rainbow)" text-anchor="middle">
+  <text x="128" y="212">我
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 0 -18; 0 5; 0 0" dur="2.6s" begin="0s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;0.35;0.65;1"
+      keySplines=".3 1.4 .5 1;.4 0 .6 1;.3 1 .5 1"/>
+  </text>
+  <text x="352" y="212">是
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 0 -18; 0 5; 0 0" dur="2.6s" begin="0.14s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;0.35;0.65;1"
+      keySplines=".3 1.4 .5 1;.4 0 .6 1;.3 1 .5 1"/>
+  </text>
+  <text x="584" y="212">G
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 0 -18; 0 5; 0 0" dur="2.6s" begin="0.28s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;0.35;0.65;1"
+      keySplines=".3 1.4 .5 1;.4 0 .6 1;.3 1 .5 1"/>
+  </text>
+  <text x="770" y="212">A
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 0 -18; 0 5; 0 0" dur="2.6s" begin="0.42s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;0.35;0.65;1"
+      keySplines=".3 1.4 .5 1;.4 0 .6 1;.3 1 .5 1"/>
+  </text>
+  <text x="958" y="212">Y
+    <animateTransform attributeName="transform" type="translate"
+      values="0 0; 0 -18; 0 5; 0 0" dur="2.6s" begin="0.56s" repeatCount="indefinite"
+      calcMode="spline" keyTimes="0;0.35;0.65;1"
+      keySplines=".3 1.4 .5 1;.4 0 .6 1;.3 1 .5 1"/>
+  </text>
+</g>
+
+<!-- RGB split ghosts: brief chromatic glitch every few seconds -->
+<g fill="#22d3ff" font-family="'PingFang SC',sans-serif" font-size="184" font-weight="900"
+   text-anchor="middle" opacity="0">
+  <text x="128" y="212">我</text>
+  <text x="352" y="212">是</text>
+  <text x="584" y="212">G</text>
+  <text x="770" y="212">A</text>
+  <text x="958" y="212">Y</text>
+  <animate attributeName="opacity" values="0;0;0.85;0;0;0.7;0;0" dur="5s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate"
+    values="-7 0;-7 0;-7 0;-7 0;-7 0;-7 0;-7 0;-7 0" dur="5s" repeatCount="indefinite"/>
+</g>
+<g fill="#ff2d95" font-family="'PingFang SC',sans-serif" font-size="184" font-weight="900"
+   text-anchor="middle" opacity="0">
+  <text x="128" y="212">我</text>
+  <text x="352" y="212">是</text>
+  <text x="584" y="212">G</text>
+  <text x="770" y="212">A</text>
+  <text x="958" y="212">Y</text>
+  <animate attributeName="opacity" values="0;0;0.85;0;0;0.7;0;0" dur="5s" begin="0.08s" repeatCount="indefinite"/>
+  <animateTransform attributeName="transform" type="translate"
+    values="7 0;7 0;7 0;7 0;7 0;7 0;7 0;7 0" dur="5s" repeatCount="indefinite"/>
+</g>
+</svg>
