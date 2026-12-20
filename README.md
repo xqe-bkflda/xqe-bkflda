@@ -4,9 +4,7 @@
 
 <br><br>
 
-<a href="https://xqe-bkflda.github.io/xqe-bkflda/moonlight.html">🌙 月光版</a>
-&nbsp;&nbsp;·&nbsp;&nbsp;
-<a href="https://xqe-bkflda.github.io/xqe-bkflda/gay.html">✨ 炫彩版</a>
+<a href="https://xqe-bkflda.github.io/xqe-bkflda/moonlight.html">🌙 月光版</a> &nbsp;·&nbsp; <a href="https://xqe-bkflda.github.io/xqe-bkflda/gay.html">✨ 炫彩版</a>
 
 <br><br>
 
