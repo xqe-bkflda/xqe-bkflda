@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" fill="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#faf7f6"/>
+    <stop offset="52%" stop-color="#f6f0ef"/>
+    <stop offset="100%" stop-color="#f3eee9"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#f4d9c2" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#f4d9c2" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="clip"><rect x="0" y="88" width="960" height="300"/></clipPath>
+</defs>
+
+<rect width="960" height="460" rx="18" fill="url(#bg)"/>
+<ellipse cx="749" cy="92" rx="300" ry="220" fill="url(#glow)"/>
+
+<!-- header -->
+<text x="64" y="54" fill="#b9aeb4" font-family="'Space Grotesk',sans-serif" font-size="16" letter-spacing="5">NOW PLAYING</text>
+<rect x="62" y="68" width="42" height="2" rx="1" fill="#c9a98d"/>
+
+<!-- centre spotlight band -->
+<rect x="40" y="210" width="880" height="72" rx="12" fill="#ffffff" opacity="0.35"/>
+<rect x="40" y="210" width="3" height="72" rx="1.5" fill="#c9a98d" opacity="0.8"/>
+
+<!-- scrolling lyrics -->
+<g clip-path="url(#clip)">
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Noto Sans CJK SC',sans-serif">
+  <text x="64" y="0" font-weight="600" fill="#b9aeb4" font-size="34" letter-spacing="1">讲解讲解讲解……<animate attributeName="fill" values="#c98d5e;#b9aeb4" keyTimes="0;0.02668" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="46" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">********<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.02668;0.03557" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="92" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">全面战争模拟器<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.03557;0.05634" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="138" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">巨大格调很肥美<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.05634;0.07853" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="184" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">可御风雪可染冰绡<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.07853;0.09755" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="230" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">像素方块的硬核才是王道<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.09755;0.13769" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="276" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">你的卡通滚木根本没技巧<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.13769;0.18242" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="322" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">故准心*******<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.18242;0.21094" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="368" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">一直烦串不串<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.21094;0.23137" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="414" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">九一九一七八六七六七<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.23137;0.26271" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="460" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">GOGOGOGO<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.26271;0.26306" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="506" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.26306;0.27398" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="552" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.27398;0.30919" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="598" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.30919;0.32926" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="644" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.32926;0.36096" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="690" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">鸡式鼻式羊式牛式<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.36096;0.38033" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="736" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木狠狠干到底<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.38033;0.40779" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="782" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木狠狠干到底<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.40779;0.44970" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="828" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">干到底<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.44970;0.53351" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="874" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">故准心*******<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.53351;0.56345" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="920" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">一直烦串不串<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.56345;0.57401" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="966" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">巨大格调很肥美<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.57401;0.64198" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1012" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">可御风雪可染冰绡<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.64198;0.66592" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1058" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">方块的硬核才是王道<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.66592;0.70114" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1104" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">你的卡通滚木根本没技巧<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.70114;0.74516" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1150" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">一直烦串不串<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.74516;0.76770" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1196" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">九一九一七八六七六七<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.76770;0.79939" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1242" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.79939;0.81524" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1288" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.81524;0.83214" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1334" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.83214;0.85644" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1380" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木滚木滚木<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.85644;0.92335" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1426" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">鸡式鼻式羊式牛式<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.92335;0.94553" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1472" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木狠狠干到底<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.94553;0.97652" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  <text x="64" y="1518" font-weight="500" fill="#b9aeb4" font-size="34" letter-spacing="1">滚木滚木狠狠干到底<animate attributeName="fill" values="#b9aeb4;#c98d5e;#b9aeb4" keyTimes="0;0.97652;1.00000" calcMode="discrete" dur="85.190s" repeatCount="indefinite"/></text>
+  </g>
+  <animateTransform attributeName="transform" type="translate"
+    values="0,250;0,204;0,158;0,112;0,66;0,20;0,-26;0,-72;0,-118;0,-164;0,-210;0,-256;0,-302;0,-348;0,-394;0,-440;0,-486;0,-532;0,-578;0,-624;0,-670;0,-716;0,-762;0,-808;0,-854;0,-900;0,-946;0,-992;0,-1038;0,-1084;0,-1130;0,-1176;0,-1222;0,-1268;0,-1268" keyTimes="0.00000;0.02668;0.03557;0.05634;0.07853;0.09755;0.13769;0.18242;0.21094;0.23137;0.26271;0.26306;0.27398;0.30919;0.32926;0.36096;0.38033;0.40779;0.44970;0.53351;0.56345;0.57401;0.64198;0.66592;0.70114;0.74516;0.76770;0.79939;0.81524;0.83214;0.85644;0.92335;0.94553;0.97652;1"
+    calcMode="discrete" dur="85.190s" repeatCount="indefinite"/>
+</g>
+
+<!-- progress bar -->
+<rect x="64" y="430" width="832" height="2" rx="1" fill="#e6dcd8"/>
+<rect x="64" y="430" width="0" height="2" rx="1" fill="#c9a98d">
+  <animate attributeName="width" from="0" to="832" dur="85.190s" repeatCount="indefinite"/>
+</rect>
+</svg>
