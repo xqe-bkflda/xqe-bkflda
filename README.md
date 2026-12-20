@@ -1,13 +1,19 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/xqe-bkflda/xqe-bkflda/main/assets/banner.png" width="100%" alt="xqe-bkflda — silver · amber · sakura">
+&nbsp;
 
-<br><br>
+# xqe-bkflda
 
-<a href="https://xqe-bkflda.github.io/xqe-bkflda/moonlight.html">🌙 月光版</a> &nbsp;·&nbsp; <a href="https://xqe-bkflda.github.io/xqe-bkflda/gay.html">✨ 炫彩版</a>
+<sub>silver &nbsp;·&nbsp; amber &nbsp;·&nbsp; sakura</sub>
 
-<br><br>
+&nbsp;
 
-<sub>silver · amber · sakura &nbsp;—&nbsp; 把喜欢的东西，做成自己喜欢的样子</sub>
+> 把喜欢的东西，做成自己喜欢的样子
+
+&nbsp;
+
+---
+
+&nbsp;
 
 </div>
